@@ -24,7 +24,7 @@ The appliation requires to be run as administrator.
 This is because a lot of the scripts will not be working as intended otherwise.
 * Enable administrator privileges for the exectuable  
 Right click on the executable, go to the compatibility page and enable `Run this program as an administrator` under the settings.  
-![run-as-administrator.png](https://github.com/ttv-interactive/docs/blob/main/script-interactor/images/run-as-administrator-exe.png?raw=true)
+![run-as-administrator.png](https://github.com/viktorholk/script-interactor/blob/main/docs/images/run-as-administrator-exe.png?raw=true)
 * Enable administrator privileges for the terminal  
 If you're running the applicaton through the terminal. The terminal has to also be run with elevated privileges.  
 When opening the terminal make sure you right click and `Run as administrator`  
