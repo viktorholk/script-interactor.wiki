@@ -39,8 +39,5 @@ With this, you can import the file in OBS, and the current running script will b
 * Browse the local path on your computer where Script Interactor is located. and select ``obs.txt``
 * You can now move the text source to your desired location on your screen.
 
-
 ![OBS](https://github.com/viktorholk/script-interactor/blob/main/docs/images/obs.png?raw=true)
-
-### Click [here](https://github.com/ttv-interactive/script-interactor) to return to the script-interactor repository.
 
