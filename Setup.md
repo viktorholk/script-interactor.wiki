@@ -1,4 +1,4 @@
-## Initial setup
+# Initial setup
 Run the application first to create the necessary config files.  
 Open the `settings.json` in your config folder.  
 It will look something like this:
@@ -19,7 +19,7 @@ Fill in your bot's credentials.
   **DO NOT SHARE THIS TOKEN WITH ANYONE**
 
 Remember that each time you change the configuration or add new scripts, restart the application.
-## Administrative Privileges
+# Administrative Privileges
 The appliation requires to be run as administrator.  
 This is because a lot of the scripts will not be working as intended otherwise.
 * Enable administrator privileges for the exectuable  
