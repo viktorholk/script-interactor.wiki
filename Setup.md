@@ -1,3 +1,4 @@
+## Initial setup
 Run the application first to create the necessary config files.  
 Open the `settings.json` in your config folder.  
 It will look something like this:
